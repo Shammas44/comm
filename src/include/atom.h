@@ -1,0 +1,7 @@
+#ifndef _COMM_ATOM_INCLUDED
+#define _COMM_ATOM_INCLUDED
+      int   atom_length(const char *str);
+const char *atom_new   (const char *str, int len);
+const char *atom_string(const char *str);
+const char *atom_int   (long n);
+#endif
